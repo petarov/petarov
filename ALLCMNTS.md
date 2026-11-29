@@ -1,7 +1,7 @@
 **pull requests, issues, comments** <sub>all</sub>
 
-- `mybatis/mybatis-3` **[Breaking change in DefaultParameterHandler#getParamJdbcType() with PostgreSQL](https://github.com/mybatis/mybatis-3/issues/3829)** - 19 days ago
-- `Nio03/unricopie` **[[recomp] Alley Cat](https://github.com/Nio03/unricopie/issues/30)** - 26 days ago
+- `mybatis/mybatis-3` **[Breaking change in DefaultParameterHandler#getParamJdbcType() with PostgreSQL](https://github.com/mybatis/mybatis-3/issues/3829)** - 20 days ago
+- `Nio03/unricopie` **[[recomp] Alley Cat](https://github.com/Nio03/unricopie/issues/30)** - 27 days ago
 - `petarov/bulgarian-control-numbers` **[EGN 1234567890 should be invalid](https://github.com/petarov/bulgarian-control-numbers/issues/271)** - 1 month ago
 - `Nio03/unricopie` **[[recomp] Saboteur II: Avenging Angel (1987)](https://github.com/Nio03/unricopie/issues/31)** - 1 month ago
 - `neurocontrarian/recomp-board` **[Manifest: Saboteur II: Avenging Angel, 1987 (x86-64 port)](https://github.com/neurocontrarian/recomp-board/issues/117)** - 1 month ago
@@ -60,11 +60,11 @@
 - `kenamick/game-off-2017` **[Add shadows](https://github.com/kenamick/game-off-2017/issues/22)** - 3 years ago
 - `kenamick/game-off-2017` **[Add player lives](https://github.com/kenamick/game-off-2017/issues/19)** - 3 years ago
 - `kenamick/game-off-2017` **[Desktop version](https://github.com/kenamick/game-off-2017/issues/21)** - 3 years ago
+- `kenamick/game-off-2017` **[You can't hit when invincible](https://github.com/kenamick/game-off-2017/issues/16)** - 3 years ago
 - `kenamick/game-off-2017` **[Improve enemies AI](https://github.com/kenamick/game-off-2017/issues/15)** - 3 years ago
 - `kenamick/game-off-2017` **[Font issues](https://github.com/kenamick/game-off-2017/issues/17)** - 3 years ago
-- `kenamick/game-off-2017` **[You can't hit when invincible](https://github.com/kenamick/game-off-2017/issues/16)** - 3 years ago
-- `kenamick/game-off-2017` **[Game Score & Hall of Fame](https://github.com/kenamick/game-off-2017/issues/13)** - 3 years ago
 - `kenamick/game-off-2017` **[HUD: Enemies counter](https://github.com/kenamick/game-off-2017/issues/12)** - 3 years ago
+- `kenamick/game-off-2017` **[Game Score & Hall of Fame](https://github.com/kenamick/game-off-2017/issues/13)** - 3 years ago
 - `kenamick/game-off-2017` **[Breakable objects](https://github.com/kenamick/game-off-2017/issues/11)** - 3 years ago
 - `kenamick/game-off-2017` **[Player moves too slow or seems like moving too slow](https://github.com/kenamick/game-off-2017/issues/8)** - 3 years ago
 - `petarov/translitbg.js` **[Update translitbg.js](https://github.com/petarov/translitbg.js/pull/83)** - 3 years ago
@@ -140,7 +140,7 @@
 - `kenamick/spaceghost-cga` **[TODOs v1](https://github.com/kenamick/spaceghost-cga/issues/1)** - 7 years ago
 - `microsoft/mssql-jdbc` **[java.time.OffsetDateTime value sent to the server should not be affected by the default time zone.](https://github.com/microsoft/mssql-jdbc/pull/831)** - 7 years ago
 - `erazorbg/smfapi` **[More Test cases](https://github.com/erazorbg/smfapi/issues/3)** - 7 years ago
-- `invertase/react-native-firebase` **[Android: JDK 10 not supported for v4.1.0](https://github.com/invertase/react-native-firebase/issues/1070)** - 7 years ago
+- `invertase/react-native-firebase` **[Android: JDK 10 not supported for v4.1.0](https://github.com/invertase/react-native-firebase/issues/1070)** - 8 years ago
 - `k0shk0sh/FastHub` **[Add missing BG language translations](https://github.com/k0shk0sh/FastHub/pull/2060)** - 8 years ago
 - `mcollovati/vertx-vaadin` **[Create branch for vaadin 10 support](https://github.com/mcollovati/vertx-vaadin/issues/4)** - 8 years ago
 - `vexelon-dot-net/currencybg.app` **[Немска локализация](https://github.com/vexelon-dot-net/currencybg.app/issues/32)** - 8 years ago
@@ -151,7 +151,6 @@
 - `kenamick/game-off-2017` **[The Punch Plan](https://github.com/kenamick/game-off-2017/issues/2)** - 8 years ago
 - `akhikhl/wuff` **[Errror with Convert existing Eclipse plugins and apps to Gradle](https://github.com/akhikhl/wuff/issues/113)** - 8 years ago
 - `viritin/viritin` **[BrowserCookie NPE when reading cookie](https://github.com/viritin/viritin/issues/53)** - 8 years ago
-- `petarov/wuff` **[Add missing extendsFrom directives.](https://github.com/petarov/wuff/pull/1)** - 8 years ago
 - `slimphp/Slim` **[Documentation is awesome, tutorials are lacking](https://github.com/slimphp/Slim/issues/656)** - 8 years ago
 - `ionic-team/ionic-framework` **[bug: node.js 5.0.0 and ionic-cli problem](https://github.com/ionic-team/ionic-framework/issues/4598)** - 8 years ago
 - `ionic-team/ionic-framework` **[bug: window.device is undefined](https://github.com/ionic-team/ionic-framework/issues/4370)** - 8 years ago
@@ -320,9 +319,9 @@
 - `vexelon-dot-net/currencybg.app` **[Bugfix/minor updates and fixes](https://github.com/vexelon-dot-net/currencybg.app/pull/33)** - 9 years ago
 - `vexelon-dot-net/currencybg.app` **[Back-end calculator](https://github.com/vexelon-dot-net/currencybg.app/issues/24)** - 9 years ago
 - `vexelon-dot-net/currencybg.app` **[Feature/#24 calculator ui](https://github.com/vexelon-dot-net/currencybg.app/pull/31)** - 9 years ago
-- `vexelon-dot-net/currencybg.app` **[Feature/#3 multiple sources view](https://github.com/vexelon-dot-net/currencybg.app/pull/29)** - 9 years ago
-- `vexelon-dot-net/currencybg.app` **[Рефакторинг на API слой](https://github.com/vexelon-dot-net/currencybg.app/issues/15)** - 9 years ago
-- `vexelon-dot-net/currencybg.app` **[Валутна информация от множество източници](https://github.com/vexelon-dot-net/currencybg.app/issues/3)** - 9 years ago
+- `vexelon-dot-net/currencybg.app` **[Feature/#3 multiple sources view](https://github.com/vexelon-dot-net/currencybg.app/pull/29)** - 10 years ago
+- `vexelon-dot-net/currencybg.app` **[Рефакторинг на API слой](https://github.com/vexelon-dot-net/currencybg.app/issues/15)** - 10 years ago
+- `vexelon-dot-net/currencybg.app` **[Валутна информация от множество източници](https://github.com/vexelon-dot-net/currencybg.app/issues/3)** - 10 years ago
 - `vexelon-dot-net/currencybg.server` **[Bugfix/json fixes](https://github.com/vexelon-dot-net/currencybg.server/pull/46)** - 10 years ago
 - `vexelon-dot-net/currencybg.server` **[Upgrade Gradle wrapper to v3.2](https://github.com/vexelon-dot-net/currencybg.server/pull/45)** - 10 years ago
 - `vexelon-dot-net/currencybg.app` **[Feature/fix convert fragment](https://github.com/vexelon-dot-net/currencybg.app/pull/27)** - 10 years ago
@@ -393,7 +392,7 @@
 - `schteppe/p2.js` **[DOM rendering demo](https://github.com/schteppe/p2.js/issues/45)** - 10 years ago
 - `ionic-team/ionic-ion-drawer` **[The drawer is close or open when I scroll down or up](https://github.com/ionic-team/ionic-ion-drawer/issues/6)** - 10 years ago
 - `johndevs/gradle-vaadin-plugin` **[plus(Iterable<FileCollection>) warning](https://github.com/johndevs/gradle-vaadin-plugin/issues/209)** - 10 years ago
-- `kenamick/savagewheels` **[Can't Build - $TMP_PATH not defined?](https://github.com/kenamick/savagewheels/issues/5)** - 10 years ago
+- `kenamick/savagewheels` **[Can't Build - $TMP_PATH not defined?](https://github.com/kenamick/savagewheels/issues/5)** - 11 years ago
 - `johndevs/gradle-vaadin-plugin` **[vaadinCompileWidgetset fails on 0.10.3 with gradle 2.8](https://github.com/johndevs/gradle-vaadin-plugin/issues/210)** - 11 years ago
 - `cmackay/google-analytics-plugin` **[more than one library with package name 'com.google.android.gms'](https://github.com/cmackay/google-analytics-plugin/issues/49)** - 11 years ago
 - `allegro/axion-release-plugin` **[Custom or no version incrementer](https://github.com/allegro/axion-release-plugin/issues/112)** - 11 years ago
