@@ -1,6 +1,6 @@
 **pull requests, issues, comments** <sub>all</sub>
 
-- `mybatis/mybatis-3` **[Breaking change in DefaultParameterHandler#getParamJdbcType() with PostgreSQL](https://github.com/mybatis/mybatis-3/issues/3829)** - 24 days ago
+- `mybatis/mybatis-3` **[Breaking change in DefaultParameterHandler#getParamJdbcType() with PostgreSQL](https://github.com/mybatis/mybatis-3/issues/3829)** - 25 days ago
 - `Nio03/unricopie` **[[recomp] Alley Cat](https://github.com/Nio03/unricopie/issues/30)** - 1 month ago
 - `petarov/bulgarian-control-numbers` **[EGN 1234567890 should be invalid](https://github.com/petarov/bulgarian-control-numbers/issues/271)** - 1 month ago
 - `Nio03/unricopie` **[[recomp] Saboteur II: Avenging Angel (1987)](https://github.com/Nio03/unricopie/issues/31)** - 1 month ago
@@ -317,7 +317,7 @@
 - `vexelon-dot-net/currencybg.server` **[JSONP поддържка в API-то](https://github.com/vexelon-dot-net/currencybg.server/issues/38)** - 9 years ago
 - `vexelon-dot-net/currencybg.app` **[Feature/#30 users info](https://github.com/vexelon-dot-net/currencybg.app/pull/34)** - 9 years ago
 - `vexelon-dot-net/currencybg.app` **[Bugfix/minor updates and fixes](https://github.com/vexelon-dot-net/currencybg.app/pull/33)** - 9 years ago
-- `vexelon-dot-net/currencybg.app` **[Back-end calculator](https://github.com/vexelon-dot-net/currencybg.app/issues/24)** - 9 years ago
+- `vexelon-dot-net/currencybg.app` **[Back-end calculator](https://github.com/vexelon-dot-net/currencybg.app/issues/24)** - 10 years ago
 - `vexelon-dot-net/currencybg.app` **[Feature/#24 calculator ui](https://github.com/vexelon-dot-net/currencybg.app/pull/31)** - 10 years ago
 - `vexelon-dot-net/currencybg.app` **[Feature/#3 multiple sources view](https://github.com/vexelon-dot-net/currencybg.app/pull/29)** - 10 years ago
 - `vexelon-dot-net/currencybg.app` **[Рефакторинг на API слой](https://github.com/vexelon-dot-net/currencybg.app/issues/15)** - 10 years ago
