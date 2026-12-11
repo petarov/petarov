@@ -1,12 +1,12 @@
 **recent work** <sub>past 30 days</sub>
 
-  - **[nenu](https://github.com/petarov/nenu)** - in the last 24 hours
-  - **[neverstarget](https://github.com/petarov/neverstarget)** - 2 days ago
-  - **[starghlist](https://github.com/petarov/starghlist)** - 13 days ago
+  - **[neverstarget](https://github.com/petarov/neverstarget)** - in the last 24 hours
+  - **[nenu](https://github.com/petarov/nenu)** - 1 day ago
+  - **[starghlist](https://github.com/petarov/starghlist)** - 14 days ago
 
 **random**
 
-  - **[game-off-2012](https://github.com/kenamick/game-off-2012)** - 8 years ago
+  - **[currencybg.app](https://github.com/vexelon-dot-net/currencybg.app)** - 3 years ago
 
 **pull requests, issues, comments** <sub>past 12 months, [all](ALLCMNTS.md)</sub>
 
@@ -23,4 +23,4 @@
   - **[azure-core-http-netty:1.6.12    CVE-2025-67735](https://github.com/Azure/azure-sdk-for-java/issues/47616#issuecomment-3709873039)** - 11 months ago
   - **[Flyway 11.13.x: Flyway exception is thrown only when running my jar, gradle run works normally](https://github.com/flyway/flyway/issues/4157#issuecomment-3664568316)** - 11 months ago
 
-<sub>updated: 2026-12-10 | gh(@]vexelon.net</sub>
+<sub>updated: 2026-12-11 | gh(@]vexelon.net</sub>

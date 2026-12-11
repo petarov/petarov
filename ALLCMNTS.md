@@ -181,11 +181,11 @@
 - `cmackay/google-analytics-plugin` **[Feature/#77 custom framework version](https://github.com/cmackay/google-analytics-plugin/pull/79)** - 8 years ago
 - `kenamick/game-off-2017` **[Kicks are too slow](https://github.com/kenamick/game-off-2017/issues/9)** - 8 years ago
 - `kenamick/game-off-2017` **[HUD: Show enemy hit points](https://github.com/kenamick/game-off-2017/issues/14)** - 8 years ago
-- `vexelon-dot-net/currencybg.app` **[Add new currencies from 1.5](https://github.com/vexelon-dot-net/currencybg.app/issues/84)** - 8 years ago
-- `vexelon-dot-net/currencybg.app` **[Add xchangebg crypto source](https://github.com/vexelon-dot-net/currencybg.app/pull/94)** - 8 years ago
-- `vexelon-dot-net/currencybg.server` **[Feature/unit tests and preps](https://github.com/vexelon-dot-net/currencybg.server/pull/107)** - 8 years ago
-- `vexelon-dot-net/currencybg.server` **[Нов източник - xchange.bg](https://github.com/vexelon-dot-net/currencybg.server/issues/98)** - 8 years ago
-- `vexelon-dot-net/currencybg.server` **[Feature/#98 xchangebg](https://github.com/vexelon-dot-net/currencybg.server/pull/106)** - 8 years ago
+- `vexelon-dot-net/currencybg.app` **[Add new currencies from 1.5](https://github.com/vexelon-dot-net/currencybg.app/issues/84)** - 9 years ago
+- `vexelon-dot-net/currencybg.app` **[Add xchangebg crypto source](https://github.com/vexelon-dot-net/currencybg.app/pull/94)** - 9 years ago
+- `vexelon-dot-net/currencybg.server` **[Feature/unit tests and preps](https://github.com/vexelon-dot-net/currencybg.server/pull/107)** - 9 years ago
+- `vexelon-dot-net/currencybg.server` **[Нов източник - xchange.bg](https://github.com/vexelon-dot-net/currencybg.server/issues/98)** - 9 years ago
+- `vexelon-dot-net/currencybg.server` **[Feature/#98 xchangebg](https://github.com/vexelon-dot-net/currencybg.server/pull/106)** - 9 years ago
 - `kenamick/game-off-2017` **[Confusion at the end of Act 2](https://github.com/kenamick/game-off-2017/issues/10)** - 9 years ago
 - `kenamick/game-off-2017` **[The Punch Script](https://github.com/kenamick/game-off-2017/issues/3)** - 9 years ago
 - `github/game-off-2013` **[Submission timezone](https://github.com/github/game-off-2013/issues/22)** - 9 years ago
@@ -432,8 +432,8 @@
 - `melonjs/melonJS` **[add support for Web Audio API](https://github.com/melonjs/melonJS/issues/157)** - 12 years ago
 - `melonjs/melonJS` **[ScreenObject.floating is difficult to change.](https://github.com/melonjs/melonJS/issues/321)** - 12 years ago
 - `melonjs/melonJS` **[Add support for toDataURL for `me.Renderable`](https://github.com/melonjs/melonJS/issues/322)** - 12 years ago
-- `fogleman/Craft` **[Crashes at start in another folder [minor]](https://github.com/fogleman/Craft/issues/18)** - 12 years ago
-- `fogleman/Craft` **[Texture file is not original](https://github.com/fogleman/Craft/issues/15)** - 12 years ago
+- `fogleman/Craft` **[Crashes at start in another folder [minor]](https://github.com/fogleman/Craft/issues/18)** - 13 years ago
+- `fogleman/Craft` **[Texture file is not original](https://github.com/fogleman/Craft/issues/15)** - 13 years ago
 - `melonjs/melonJS` **['animationspeed' is irrelevant when extending AnimationSheet](https://github.com/melonjs/melonJS/issues/298)** - 13 years ago
 - `vexelon-dot-net/e-additives.web` **[Comments on additives pages](https://github.com/vexelon-dot-net/e-additives.web/issues/27)** - 13 years ago
 - `slimphp/Slim` **[Routing broken in 2.3.3 when using Apache aliases](https://github.com/slimphp/Slim/issues/655)** - 13 years ago
