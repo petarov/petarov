@@ -1,14 +1,14 @@
 **recent work** <sub>past 30 days</sub>
 
-  - **[neverstarget](https://github.com/petarov/neverstarget)** - in the last 24 hours
-  - **[apple-bundle-ids](https://github.com/petarov/apple-bundle-ids)** - in the last 24 hours
+  - **[neverstarget](https://github.com/petarov/neverstarget)** - 1 day ago
+  - **[apple-bundle-ids](https://github.com/petarov/apple-bundle-ids)** - 1 day ago
   - **[apple-mdm-clients](https://github.com/petarov/apple-mdm-clients)** - 1 day ago
-  - **[nenu](https://github.com/petarov/nenu)** - 6 days ago
-  - **[starghlist](https://github.com/petarov/starghlist)** - 18 days ago
+  - **[nenu](https://github.com/petarov/nenu)** - 7 days ago
+  - **[starghlist](https://github.com/petarov/starghlist)** - 19 days ago
 
 **random**
 
-  - **[e-additives.cli](https://github.com/vexelon-dot-net/e-additives.cli)** - 8 years ago
+  - **[apns-push-cmd](https://github.com/petarov/apns-push-cmd)** - 1 month ago
 
 **pull requests, issues, comments** <sub>past 12 months, [all](ALLCMNTS.md)</sub>
 
@@ -23,6 +23,5 @@
   - **[Updating to Netty 4.2](https://github.com/jchambers/pushy/issues/1120#issuecomment-4213093704)** - 8 months ago
   - **[Cline tried to use write_to_file without value for required parameter 'content'. Retrying...](https://github.com/cline/cline/issues/7998#issuecomment-3711284515)** - 11 months ago
   - **[azure-core-http-netty:1.6.12    CVE-2025-67735](https://github.com/Azure/azure-sdk-for-java/issues/47616#issuecomment-3709873039)** - 11 months ago
-  - **[Flyway 11.13.x: Flyway exception is thrown only when running my jar, gradle run works normally](https://github.com/flyway/flyway/issues/4157#issuecomment-3664568316)** - 11 months ago
 
-<sub>updated: 2026-12-16 | gh(@]vexelon.net</sub>
+<sub>updated: 2026-12-17 | gh(@]vexelon.net</sub>
