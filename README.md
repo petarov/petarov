@@ -1,21 +1,21 @@
 **recent work** <sub>past 30 days</sub>
 
-  - **[neverstarget](https://github.com/petarov/neverstarget)** - in the last 24 hours
-  - **[apple-bundle-ids](https://github.com/petarov/apple-bundle-ids)** - 2 days ago
-  - **[apple-mdm-clients](https://github.com/petarov/apple-mdm-clients)** - 2 days ago
-  - **[nenu](https://github.com/petarov/nenu)** - 8 days ago
-  - **[starghlist](https://github.com/petarov/starghlist)** - 20 days ago
+  - **[apple-mdm-clients](https://github.com/petarov/apple-mdm-clients)** - in the last 24 hours
+  - **[neverstarget](https://github.com/petarov/neverstarget)** - 1 day ago
+  - **[apple-bundle-ids](https://github.com/petarov/apple-bundle-ids)** - 3 days ago
+  - **[nenu](https://github.com/petarov/nenu)** - 9 days ago
+  - **[starghlist](https://github.com/petarov/starghlist)** - 21 days ago
 
 **random**
 
-  - **[amapi-feed](https://github.com/petarov/amapi-feed)** - 3 months ago
+  - **[apns-push-cmd](https://github.com/petarov/apns-push-cmd)** - 1 month ago
 
 **pull requests, issues, comments** <sub>past 12 months, [all](ALLCMNTS.md)</sub>
 
   - **[Breaking change in DefaultParameterHandler#getParamJdbcType() with PostgreSQL](https://github.com/mybatis/mybatis-3/issues/3829)** - 1 month ago
   - **[[recomp] Alley Cat](https://github.com/Nio03/unricopie/issues/30)** - 1 month ago
   - **[EGN 1234567890 should be invalid](https://github.com/petarov/bulgarian-control-numbers/issues/271#issuecomment-6339122949)** - 1 month ago
-  - **[[recomp] Saboteur II: Avenging Angel (1987)](https://github.com/Nio03/unricopie/issues/31)** - 1 month ago
+  - **[[recomp] Saboteur II: Avenging Angel (1987)](https://github.com/Nio03/unricopie/issues/31)** - 2 months ago
   - **[Manifest: Saboteur II: Avenging Angel, 1987 (x86-64 port)](https://github.com/neurocontrarian/recomp-board/issues/117)** - 2 months ago
   - **[Manifest: Alley Cat 1984 (x86-64 port)](https://github.com/neurocontrarian/recomp-board/issues/116)** - 2 months ago
   - **[Bump jackson from 2.21.3 to 2.22.0](https://github.com/petarov/apple-mdm-clients/pull/44#issuecomment-4607048528)** - 6 months ago
@@ -24,4 +24,4 @@
   - **[Cline tried to use write_to_file without value for required parameter 'content'. Retrying...](https://github.com/cline/cline/issues/7998#issuecomment-3711284515)** - 11 months ago
   - **[azure-core-http-netty:1.6.12    CVE-2025-67735](https://github.com/Azure/azure-sdk-for-java/issues/47616#issuecomment-3709873039)** - 11 months ago
 
-<sub>updated: 2026-12-18 | gh(@]vexelon.net</sub>
+<sub>updated: 2026-12-19 | gh(@]vexelon.net</sub>
