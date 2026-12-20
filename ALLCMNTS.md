@@ -179,8 +179,8 @@
 - `kenamick/game-off-2017` **[Make it rain](https://github.com/kenamick/game-off-2017/issues/18)** - 8 years ago
 - `cmackay/google-analytics-plugin` **[Incompatibility with phonegap-plugin-push](https://github.com/cmackay/google-analytics-plugin/issues/77)** - 8 years ago
 - `cmackay/google-analytics-plugin` **[Feature/#77 custom framework version](https://github.com/cmackay/google-analytics-plugin/pull/79)** - 8 years ago
-- `kenamick/game-off-2017` **[Kicks are too slow](https://github.com/kenamick/game-off-2017/issues/9)** - 8 years ago
-- `kenamick/game-off-2017` **[HUD: Show enemy hit points](https://github.com/kenamick/game-off-2017/issues/14)** - 8 years ago
+- `kenamick/game-off-2017` **[Kicks are too slow](https://github.com/kenamick/game-off-2017/issues/9)** - 9 years ago
+- `kenamick/game-off-2017` **[HUD: Show enemy hit points](https://github.com/kenamick/game-off-2017/issues/14)** - 9 years ago
 - `vexelon-dot-net/currencybg.app` **[Add new currencies from 1.5](https://github.com/vexelon-dot-net/currencybg.app/issues/84)** - 9 years ago
 - `vexelon-dot-net/currencybg.app` **[Add xchangebg crypto source](https://github.com/vexelon-dot-net/currencybg.app/pull/94)** - 9 years ago
 - `vexelon-dot-net/currencybg.server` **[Feature/unit tests and preps](https://github.com/vexelon-dot-net/currencybg.server/pull/107)** - 9 years ago
