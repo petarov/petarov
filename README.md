@@ -1,10 +1,10 @@
 **recent work** <sub>past 30 days</sub>
 
-  - **[neverstarget](https://github.com/petarov/neverstarget)** - 1 day ago
-  - **[apple-mdm-clients](https://github.com/petarov/apple-mdm-clients)** - 2 days ago
-  - **[apple-bundle-ids](https://github.com/petarov/apple-bundle-ids)** - 5 days ago
-  - **[nenu](https://github.com/petarov/nenu)** - 11 days ago
-  - **[starghlist](https://github.com/petarov/starghlist)** - 23 days ago
+  - **[neverstarget](https://github.com/petarov/neverstarget)** - in the last 24 hours
+  - **[apple-mdm-clients](https://github.com/petarov/apple-mdm-clients)** - in the last 24 hours
+  - **[apple-bundle-ids](https://github.com/petarov/apple-bundle-ids)** - 6 days ago
+  - **[nenu](https://github.com/petarov/nenu)** - 12 days ago
+  - **[starghlist](https://github.com/petarov/starghlist)** - 24 days ago
 
 **random**
 
@@ -24,4 +24,4 @@
   - **[Cline tried to use write_to_file without value for required parameter 'content'. Retrying...](https://github.com/cline/cline/issues/7998#issuecomment-3711284515)** - 11 months ago
   - **[azure-core-http-netty:1.6.12    CVE-2025-67735](https://github.com/Azure/azure-sdk-for-java/issues/47616#issuecomment-3709873039)** - 11 months ago
 
-<sub>updated: 2026-12-21 | gh(@]vexelon.net</sub>
+<sub>updated: 2026-12-22 | gh(@]vexelon.net</sub>
