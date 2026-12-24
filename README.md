@@ -1,14 +1,14 @@
 **recent work** <sub>past 30 days</sub>
 
-  - **[neverstarget](https://github.com/petarov/neverstarget)** - 1 day ago
-  - **[apple-mdm-clients](https://github.com/petarov/apple-mdm-clients)** - 1 day ago
-  - **[apple-bundle-ids](https://github.com/petarov/apple-bundle-ids)** - 7 days ago
-  - **[nenu](https://github.com/petarov/nenu)** - 13 days ago
-  - **[starghlist](https://github.com/petarov/starghlist)** - 25 days ago
+  - **[neverstarget](https://github.com/petarov/neverstarget)** - 2 days ago
+  - **[apple-mdm-clients](https://github.com/petarov/apple-mdm-clients)** - 2 days ago
+  - **[apple-bundle-ids](https://github.com/petarov/apple-bundle-ids)** - 8 days ago
+  - **[nenu](https://github.com/petarov/nenu)** - 14 days ago
+  - **[starghlist](https://github.com/petarov/starghlist)** - 26 days ago
 
 **random**
 
-  - **[strider](https://github.com/kenamick/strider)** - 4 years ago
+  - **[game-off-2017](https://github.com/kenamick/game-off-2017)** - 3 years ago
 
 **pull requests, issues, comments** <sub>past 12 months, [all](ALLCMNTS.md)</sub>
 
@@ -24,4 +24,4 @@
   - **[Cline tried to use write_to_file without value for required parameter 'content'. Retrying...](https://github.com/cline/cline/issues/7998#issuecomment-3711284515)** - 11 months ago
   - **[azure-core-http-netty:1.6.12    CVE-2025-67735](https://github.com/Azure/azure-sdk-for-java/issues/47616#issuecomment-3709873039)** - 11 months ago
 
-<sub>updated: 2026-12-23 | gh(@]vexelon.net</sub>
+<sub>updated: 2026-12-24 | gh(@]vexelon.net</sub>
