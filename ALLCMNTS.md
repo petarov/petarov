@@ -1,6 +1,6 @@
 **pull requests, issues, comments** <sub>all</sub>
 
-- `petarov/awesome-mdm-dev` **[Add apple-tv-mdm-fleet-kit (MIT Apple TV MDM templates & validator)](https://github.com/petarov/awesome-mdm-dev/pull/4)** - in the last 24 hours
+- `petarov/awesome-mdm-dev` **[Add apple-tv-mdm-fleet-kit (MIT Apple TV MDM templates & validator)](https://github.com/petarov/awesome-mdm-dev/pull/4)** - 1 day ago
 - `mybatis/mybatis-3` **[Breaking change in DefaultParameterHandler#getParamJdbcType() with PostgreSQL](https://github.com/mybatis/mybatis-3/issues/3829)** - 1 month ago
 - `Nio03/unricopie` **[[recomp] Alley Cat](https://github.com/Nio03/unricopie/issues/30)** - 1 month ago
 - `petarov/bulgarian-control-numbers` **[EGN 1234567890 should be invalid](https://github.com/petarov/bulgarian-control-numbers/issues/271)** - 2 months ago
