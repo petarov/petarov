@@ -1,6 +1,6 @@
 **pull requests, issues, comments** <sub>all</sub>
 
-- `petarov/awesome-mdm-dev` **[Add apple-tv-mdm-fleet-kit (MIT Apple TV MDM templates & validator)](https://github.com/petarov/awesome-mdm-dev/pull/4)** - 3 days ago
+- `petarov/awesome-mdm-dev` **[Add apple-tv-mdm-fleet-kit (MIT Apple TV MDM templates & validator)](https://github.com/petarov/awesome-mdm-dev/pull/4)** - 4 days ago
 - `mybatis/mybatis-3` **[Breaking change in DefaultParameterHandler#getParamJdbcType() with PostgreSQL](https://github.com/mybatis/mybatis-3/issues/3829)** - 1 month ago
 - `Nio03/unricopie` **[[recomp] Alley Cat](https://github.com/Nio03/unricopie/issues/30)** - 1 month ago
 - `petarov/bulgarian-control-numbers` **[EGN 1234567890 should be invalid](https://github.com/petarov/bulgarian-control-numbers/issues/271)** - 2 months ago
@@ -9,7 +9,7 @@
 - `neurocontrarian/recomp-board` **[Manifest: Alley Cat 1984 (x86-64 port)](https://github.com/neurocontrarian/recomp-board/issues/116)** - 2 months ago
 - `BrainJS/brain.js` **[I get error while installing brain.js](https://github.com/BrainJS/brain.js/issues/841)** - 3 months ago
 - `petarov/apple-mdm-clients` **[Bump jackson from 2.21.3 to 2.22.0](https://github.com/petarov/apple-mdm-clients/pull/44)** - 6 months ago
-- `jchambers/pushy` **[Remove fast-uuid as a dependency](https://github.com/jchambers/pushy/pull/1140)** - 6 months ago
+- `jchambers/pushy` **[Remove fast-uuid as a dependency](https://github.com/jchambers/pushy/pull/1140)** - 7 months ago
 - `eclipse-vertx/vertx-sql-client` **[NTLM Authentication to connect to SQL Server](https://github.com/eclipse-vertx/vertx-sql-client/issues/1407)** - 8 months ago
 - `Azure/azure-sdk-for-java` **[azure-core-http-netty:1.6.12    CVE-2025-67735](https://github.com/Azure/azure-sdk-for-java/issues/47616)** - 8 months ago
 - `jchambers/pushy` **[Updating to Netty 4.2](https://github.com/jchambers/pushy/issues/1120)** - 8 months ago
@@ -139,7 +139,7 @@
 - `eclipse-vertx/vert.x` **[HttpClientRequest.get/getNow is deprecated, what should I use instead?](https://github.com/eclipse-vertx/vert.x/issues/2831)** - 7 years ago
 - `mybatis/mybatis-3` **[OffsetDateTimeTypeHandler or ZonedDateTimeTypeHandler loses time zone information](https://github.com/mybatis/mybatis-3/issues/1081)** - 7 years ago
 - `kenamick/spaceghost-cga` **[TODOs v1](https://github.com/kenamick/spaceghost-cga/issues/1)** - 7 years ago
-- `microsoft/mssql-jdbc` **[java.time.OffsetDateTime value sent to the server should not be affected by the default time zone.](https://github.com/microsoft/mssql-jdbc/pull/831)** - 7 years ago
+- `microsoft/mssql-jdbc` **[java.time.OffsetDateTime value sent to the server should not be affected by the default time zone.](https://github.com/microsoft/mssql-jdbc/pull/831)** - 8 years ago
 - `erazorbg/smfapi` **[More Test cases](https://github.com/erazorbg/smfapi/issues/3)** - 8 years ago
 - `invertase/react-native-firebase` **[Android: JDK 10 not supported for v4.1.0](https://github.com/invertase/react-native-firebase/issues/1070)** - 8 years ago
 - `k0shk0sh/FastHub` **[Add missing BG language translations](https://github.com/k0shk0sh/FastHub/pull/2060)** - 8 years ago
@@ -179,7 +179,7 @@
 - `typora/typora-issues` **[file name disappearing when saving in File tree view](https://github.com/typora/typora-issues/issues/1010)** - 8 years ago
 - `kenamick/game-off-2017` **[Make it rain](https://github.com/kenamick/game-off-2017/issues/18)** - 8 years ago
 - `cmackay/google-analytics-plugin` **[Incompatibility with phonegap-plugin-push](https://github.com/cmackay/google-analytics-plugin/issues/77)** - 8 years ago
-- `cmackay/google-analytics-plugin` **[Feature/#77 custom framework version](https://github.com/cmackay/google-analytics-plugin/pull/79)** - 8 years ago
+- `cmackay/google-analytics-plugin` **[Feature/#77 custom framework version](https://github.com/cmackay/google-analytics-plugin/pull/79)** - 9 years ago
 - `kenamick/game-off-2017` **[Kicks are too slow](https://github.com/kenamick/game-off-2017/issues/9)** - 9 years ago
 - `kenamick/game-off-2017` **[HUD: Show enemy hit points](https://github.com/kenamick/game-off-2017/issues/14)** - 9 years ago
 - `vexelon-dot-net/currencybg.app` **[Add new currencies from 1.5](https://github.com/vexelon-dot-net/currencybg.app/issues/84)** - 9 years ago
