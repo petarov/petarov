@@ -1,6 +1,6 @@
 **pull requests, issues, comments** <sub>all</sub>
 
-- `petarov/awesome-mdm-dev` **[Add apple-tv-mdm-fleet-kit (MIT Apple TV MDM templates & validator)](https://github.com/petarov/awesome-mdm-dev/pull/4)** - 4 days ago
+- `petarov/awesome-mdm-dev` **[Add apple-tv-mdm-fleet-kit (MIT Apple TV MDM templates & validator)](https://github.com/petarov/awesome-mdm-dev/pull/4)** - 5 days ago
 - `mybatis/mybatis-3` **[Breaking change in DefaultParameterHandler#getParamJdbcType() with PostgreSQL](https://github.com/mybatis/mybatis-3/issues/3829)** - 1 month ago
 - `Nio03/unricopie` **[[recomp] Alley Cat](https://github.com/Nio03/unricopie/issues/30)** - 1 month ago
 - `petarov/bulgarian-control-numbers` **[EGN 1234567890 should be invalid](https://github.com/petarov/bulgarian-control-numbers/issues/271)** - 2 months ago
@@ -178,7 +178,7 @@
 - `kenamick/game-off-2017` **[Music & Sfx controls](https://github.com/kenamick/game-off-2017/issues/20)** - 8 years ago
 - `typora/typora-issues` **[file name disappearing when saving in File tree view](https://github.com/typora/typora-issues/issues/1010)** - 8 years ago
 - `kenamick/game-off-2017` **[Make it rain](https://github.com/kenamick/game-off-2017/issues/18)** - 8 years ago
-- `cmackay/google-analytics-plugin` **[Incompatibility with phonegap-plugin-push](https://github.com/cmackay/google-analytics-plugin/issues/77)** - 8 years ago
+- `cmackay/google-analytics-plugin` **[Incompatibility with phonegap-plugin-push](https://github.com/cmackay/google-analytics-plugin/issues/77)** - 9 years ago
 - `cmackay/google-analytics-plugin` **[Feature/#77 custom framework version](https://github.com/cmackay/google-analytics-plugin/pull/79)** - 9 years ago
 - `kenamick/game-off-2017` **[Kicks are too slow](https://github.com/kenamick/game-off-2017/issues/9)** - 9 years ago
 - `kenamick/game-off-2017` **[HUD: Show enemy hit points](https://github.com/kenamick/game-off-2017/issues/14)** - 9 years ago
